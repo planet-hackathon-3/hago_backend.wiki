@@ -31,7 +31,7 @@
 }
 ```
 
-- `tip/random/`: 저장된 Tip 중 하나를 랜덤으로 가져온다.
+- `/cats/tip/random/`: 저장된 Tip 중 하나를 랜덤으로 가져온다.
   - 사용되는 SQL 구문: `SELECT "cats_tip"."id", "cats_tip"."created", "cats_tip"."modified", "cats_tip"."content" FROM "cats_tip" ORDER BY RANDOM() ASC  LIMIT 1'`
   - EX)
 ```
